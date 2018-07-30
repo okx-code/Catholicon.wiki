@@ -2,7 +2,7 @@ This page specifies all the functions in Catholicon, and what arguments they tak
 
 | Name | Spec | Function |
 |-------|------|----------|
-| ` ` | `any -> any` | Yield; return **x**.
+| ` ` | `any -> any` | Yield; return **x**. Can be used to separate arguments (ie `Ȧ1 2` is `12`)
 | `#` | `any -> fun` | Convert **x** into a function.
 | `$` | `fun -> any` | Run the function **x**.
 | `Ȧ` | `str, str -> str` | Concatenate **x** with **y**.

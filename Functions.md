@@ -1,0 +1,17 @@
+This page specifies all the functions in Catholicon, and what arguments they take. Inputs are automatically coerced to the required type if possible, but output types are strict. **x** specifies the first argument to a function, **y** the second. Valid types are: any, str, fun, num, int, flt, list[], tuple[], stream[]
+
+| Name | Spec | Function |
+|-------|------|----------|
+| ` ` | `any -> any` | Yield; return **x**.
+| `#` | `any -> fun` | Convert **x** into a function.
+| `$` | `fun -> any` | Run the function **x**.
+| `Ȧ` | `str, str -> str` | Concatenate **x** with **y**.
+| `Ḃ` | `any, any, list[any, any]` | Yields a list with the two arguments as its contents
+| `Ċ` | `-> any` | Retrieves and evaluates a line of input.
+| `Ḋ` | `int -> int` | Increment.
+| `Ė` | `str, int` | Convert **x** from base **y** to base 10.
+| `Ḟ` | `int, int` | Convert **x** from base 10 to base *y**.
+| `Ġ` | `str -> str` | Returns the first characters of **x**.
+| `Ḣ` | `int -> list[int]` | 0..**x**
+| `İ` | `int -> list[int]` | 1..**x**
+| `J̇` | `int, int -> list[int]` | **x**..*y**

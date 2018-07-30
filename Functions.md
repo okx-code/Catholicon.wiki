@@ -23,5 +23,5 @@ This page specifies all the functions in Catholicon, and what arguments they tak
 
 # Special
 
-You can also represent numbers by typing them in normally. `Ḋ99` is `100`.
+You can also represent positive integers by typing them in normally. `Ḋ99` is `100`.
 Strings can be represented with double quote marks: `Ȧ"a""b"` is `ab`.

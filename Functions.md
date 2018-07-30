@@ -20,3 +20,8 @@ This page specifies all the functions in Catholicon, and what arguments they tak
 | `√` | `num -> flt` | Square root.
 | `≠` | `any, any -> bool` | **x** != **y**
 | `½` | `-> flt` | 0.5.
+
+# Special
+
+You can also represent numbers by typing them in normally. `Ḋ99` is `100`.
+Strings can be represented with double quote marks: `Ȧ"a""b"` is `ab`.

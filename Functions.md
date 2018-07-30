@@ -14,7 +14,7 @@ This page specifies all the functions in Catholicon, and what arguments they tak
 | `Ġ` | `str -> str` | Returns the first characters of **x**.
 | `Ḣ` | `int -> list[int]` | 0..**x**
 | `İ` | `int -> list[int]` | 1..**x**
-| `J̇` | `int, int -> list[int]` | **x**..*y**
+| `J̇` | `int, int -> list[int]` | **x**..**y**
 | `=` | `any, any -> bool` | **x** == **y**
 | `²` | `num -> flt` | **x** × **x**
 | `√` | `num -> flt` | Square root.

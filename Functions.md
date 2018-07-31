@@ -10,7 +10,7 @@ This page specifies all the functions in Catholicon, and what arguments they tak
 | `Ċ` | `-> any` | Retrieves and evaluates a line of input.
 | `Ḋ` | `num -> flt` | Increment.
 | `Ė` | `str, int` | Convert **x** from base **y** to base 10.
-| `Ḟ` | `int, int` | Convert **x** from base 10 to base *y**.
+| `Ḟ` | `int, int` | Convert **x** from base 10 to base **y**.
 | `Ġ` | `str -> str` | Returns the first characters of **x**.
 | `Ḣ` | `int -> list[int]` | 0..**x**
 | `İ` | `int -> list[int]` | 1..**x**

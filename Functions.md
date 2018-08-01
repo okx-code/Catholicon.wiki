@@ -33,7 +33,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `.` | `any -> any` | Print without newline.
 | `/` | vec[num, num -> num]` | Divide.
 | `:` | `list[any], list[any] -> list[any]` | List concatenate.
-| `;` | `list[any], list[any] -> list[any]` | List subtraction.
+| `;` | `list[any], list[any] -> list[any]` | List subtraction; removes the first occurrence of an item in **x** for each item in **y**.
 | `<` | `vec[num, num -> bool]` | Less than?
 | `=` | `any, any -> bool` | **x** == **y**
 | `>` | `vec[num, num -> bool]` | Greater than?

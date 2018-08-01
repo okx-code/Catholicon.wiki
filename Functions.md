@@ -45,12 +45,12 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `:` | `list[any], list[any] -> list[any]` | List concatenate.
 | `;` | `list[any], list[any] -> list[any]` | List subtraction; removes the first occurrence of an item in **x** for each item in **y**.
 | `<` | `vec[num, num -> bool]` | Less than?
-| `=` | `any, any -> bool` | **x** == **y**
+| `=` | `vec[any, any -> bool]` | **x** == **y**
 | `>` | `vec[num, num -> bool]` | Greater than?
 | `~` | n/a | Close escaped code. Example: `='a~"a"` > `=('a~, "a")` > `true`.
-| `²` | `num -> flt` | **x** * **x**
-| `√` | `num -> flt` | Square root.
-| `≠` | `any, any -> bool` | **x** != **y**
+| `²` | `vec[num -> flt]` | **x** * **x**
+| `√` | `vec[num -> flt]` | Square root.
+| `≠` | `vec[any, any -> bool]` | **x** != **y**
 | `½` | `-> flt` | 0.5
 
 # Special

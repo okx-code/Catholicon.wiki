@@ -6,19 +6,29 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 
 | Name | Spec | Function |
 |-------|------|----------|
-| `Ȧ` | `str, str -> str` | Concatenate **x** with **y**.
-| `Ḃ` | `any, any, list[any, any]` | Yields a list with the two arguments as its contents
+| `Ȧ` | `vec[str, str -> str]` | Concatenate **x** with **y**.
+| `Ḃ` | `any, any -> list[any, any]` | Yields a list with the two arguments as its contents
 | `Ċ` | `-> any` | Retrieves and evaluates a line of input.
-| `Ḋ` | `num -> flt` | Increment.
-| `Ė` | `str, int` | Convert **x** from base **y** to base 10.
-| `Ḟ` | `int, int` | Convert **x** from base 10 to base **y**.
-| `Ġ` | `str -> str` | Returns the first characters of **x**.
+| `Ḋ` | `vec[num -> flt]` | Increment.
+| `Ė` | `vec[str, int]` | Convert **x** from base **y** to base 10.
+| `Ḟ` | `vec[int, int]` | Convert **x** from base 10 to base **y**.
+| `Ġ` | `vec[str -> str]` | Returns the first character of **x**.
 | `Ḣ` | `int -> list[int]` | 0..**x**
 | `İ` | `int -> list[int]` | 1..**x**
 | `J̇` | `int, int -> list[int]` | **x**..**y**
 | `K̇` | `list[any] -> any` | Picks a random element from **x**.
+| `L̇` | `int -> list[int]` | Digits.
+| `Ṁ` | `list[int] -> int` | Undigits.
+| `Ṅ` | `list[num] -> num` | Sum.
+| `Ȯ` | `list[num] -> num` | Product.
+| `Ṗ` | `vec[str -> int]` | Convert **x** from base 2 to base 10.
+| `Q̇` | `vec[int -> str]` | Convert **x** from base 10 to base 2.
+| `Ṙ` | `vec[int -> bool]` | Is even?
+| `Ṡ` | `vec[int -> bool]` | Is odd?
+| `Ṫ` | `vec[num -> num]` | Decrement.
 | `A` | `any -> any` | Assign **x** to the variable A.
-| `a` | `-> any` | Read variable A.
+| `B` | `-> any` | Read variable A.
+| `C` | `-> int` | Read the last literal integer created. Example: `+10C` is `20`.
 | ` ` | `any -> any` | Yield; return **x**. Can be used to separate arguments (ie `Ȧ1 2` is `12`)
 | `!` | `escape(-> any) -> any` | Execute **x** until it returns the same value twice in a row. In replacement for the lack of a value, uses the previous value or the input for the first exeuction.
 | `#` | `any -> fun` | Convert **x** into a function.

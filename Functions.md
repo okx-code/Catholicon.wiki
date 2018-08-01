@@ -47,6 +47,9 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `<` | `vec[num, num -> bool]` | Less than?
 | `=` | `vec[any, any -> bool]` | **x** == **y**
 | `>` | `vec[num, num -> bool]` | Greater than?
+| `{` | `vec[num, num -> bool]` | Less than or equal to?
+| `|` | `vec[any, any -> bool]` | **x** === **y**
+| `}` | `vec[num, num -> bool]` | Less Greater or equal to?
 | `~` | n/a | Close escaped code. Example: `='a~"a"` > `=('a~, "a")` > `true`.
 | `²` | `vec[num -> flt]` | **x** * **x**
 | `√` | `vec[num -> flt]` | Square root.

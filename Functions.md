@@ -25,7 +25,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `'` | `escape(-> any) -> str` | Convert to a string.
 | `=` | `any, any -> bool` | **x** == **y**
 | `~` | n/a | Close escaped code. Example: `='a~"a"` > `=('a~, "a")` > `true`.
-| `²` | `num -> flt` | **x** × **x**
+| `²` | `num -> flt` | **x** * **x**
 | `√` | `num -> flt` | Square root.
 | `≠` | `any, any -> bool` | **x** != **y**
 | `½` | `-> flt` | 0.5

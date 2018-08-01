@@ -5,6 +5,7 @@ This page specifies all the functions in Catholicon, and what arguments they tak
 | ` ` | `any -> any` | Yield; return **x**. Can be used to separate arguments (ie `Ȧ1 2` is `12`)
 | `#` | `any -> fun` | Convert **x** into a function.
 | `$` | `fun -> any` | Run the function **x**.
+| `%` | `any -> fun(-> any)` | Escape. Example: `$%1` returns 1, as `%1` returns `fn -> 1` and `$` evaluatates it. This is different to `#` as does not evaluate the code, and instead escapes it. It is then evaluated when the method is called.
 | `Ȧ` | `str, str -> str` | Concatenate **x** with **y**.
 | `Ḃ` | `any, any, list[any, any]` | Yields a list with the two arguments as its contents
 | `Ċ` | `-> any` | Retrieves and evaluates a line of input.

@@ -77,13 +77,13 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 
 | Name | Value |
 | ---- | ----- |
-| `\`Ȧ` | 10
-| `\`Ḃ` | 100
-| `\`Ċ` | 1000
-| `\`Ḋ` | abcdefghijklmnopqrstuvwxyz
-| `\`Ė` | 3.141592653589793
-| `\Ḟ` | 1.618033988749895
-| `\Ġ` | 6.283185307179586
+| <code>`Ȧ</code> | 10
+| <code>`Ḃ</code> | 100
+| <code>`Ċ</code> | 1000
+| <code>`Ḋ</code> | abcdefghijklmnopqrstuvwxyz
+| <code>`Ė</code> | 3.141592653589793
+| <code>`Ḟ</code> | 1.618033988749895
+| <code>`Ġ</code> | 6.283185307179586
 
 # _ monads
 

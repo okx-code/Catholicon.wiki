@@ -1,8 +1,8 @@
-This page specifies all the functions in Catholicon, and what arguments they take. Inputs are automatically coerced to the required type if possible, but output types are strict. **x** specifies the first argument to a function, **y** the second. Valid types are: any, str, num, int, flt, bool, list[], tuple[], stream[], fun(), escape(), vec[]
+This page specifies all the functions in Catholicon, and what arguments they take. Inputs are automatically coerced to the required type if possible, but output types are strict. **x** specifies the first argument to a function, **y** the second. Valid types are: any, str, num, int, flt, bool, list[], tuple[], stream[], fun(), escape(), vec[], two_char().
 
 vec[] means something is vectorisable.
 
-The difference between `fun()` and `escape()` is that `fun()` is an Elixir anonymous function, and `escape()` is a function represented by the code.
+The difference between `fun()` and `escape()` is that `fun()` is an Elixir anonymous function, and `escape()` is a function represented by the code. two_char() means the function uses the next character in the code.
 
 | Name | Spec | Function |
 |-------|------|----------|
@@ -26,6 +26,12 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `Ṙ` | `vec[int -> bool]` | Is even?
 | `Ṡ` | `vec[int -> bool]` | Is odd?
 | `Ṫ` | `vec[num -> num]` | Decrement.
+| `U̇` | `vec[int -> int]` | Bit count; count the number of one bits in the binary representation of **x**.
+| `V̇` | `vec[int, int -> int]` | GCD.
+| `Ẇ` | `vec[num -> num]` | Absolute.
+| `Ẋ` | `vec[num -> int]` | Ceil.
+| `Ẏ` | `vec[num -> int]` | Floor.
+| `Ż` | `vec[num -> int]` | Round.
 | `A` | `any -> any` | Assign **x** to the variable A.
 | `B` | `-> any` | Read variable A.
 | `C` | `-> int` | Read the last literal integer created. Example: `+10C` is `20`.
@@ -47,6 +53,9 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `<` | `vec[num, num -> bool]` | Less than?
 | `=` | `vec[any, any -> bool]` | **x** == **y**
 | `>` | `vec[num, num -> bool]` | Greater than?
+| `?` | `two_char() -> str` | Get the next character literally.
+| `_` | `vec[to_char(any) -> any]` | Two character monads - see below.
+| `\`` | `two_char() -> any` | Two character nilads - see below.
 | `{` | `vec[num, num -> bool]` | Less than or equal to?
 | `\|` | `vec[any, any -> bool]` | **x** === **y**
 | `}` | `vec[num, num -> bool]` | Less Greater or equal to?
@@ -55,6 +64,40 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `√` | `vec[num -> flt]` | Square root.
 | `≠` | `vec[any, any -> bool]` | **x** != **y**
 | `½` | `-> flt` | 0.5
+
+# ` nilads
+
+| Name | Value |
+| ---- | ----- |
+| `\`Ȧ` | 10
+| `\`Ḃ` | 100
+| `\`Ċ` | 1000
+| `\`Ḋ` | abcdefghijklmnopqrstuvwxyz
+| `\`Ė` | 3.141592653589793
+
+# _ monads
+
+| Name | Spec | Value |
+| ---- | ---- | ----- |
+| `_Ȧ` | `num -> num` | **x** * 10
+| `_Ḃ` | `num -> num` | acos(**x**)
+| `_Ċ` | `num -> num` | acosh(**x**)
+| `_Ḋ` | `num -> num` | asin(**x**)
+| `_Ė` | `num -> num` | asinh(**x**)
+| `_Ḟ` | `num -> num` | atan(**x**)
+| `_Ġ` | `num -> num` | atanh(**x**)
+| `_Ḣ` | `num -> num` | cos(**x**)
+| `_İ` | `num -> num` | cosh(**x**)
+| `_J̇` | `num -> num` | erf(**x**) - error function
+| `_K̇` | `num -> num` | erfc(**x**) - 1-erf(**x**)
+| `_L̇` | `num -> num` | exp(**x**)
+| `_Ṁ` | `num -> num` | log(**x**)
+| `_Ṅ` | `num -> num` | log10(**x**)
+| `_Ȯ` | `num -> num` | log2(**x**)
+| `_Ṗ` | `num -> num` | sin(**x**)
+| `_Q̇` | `num -> num` | sinh(**x**)
+| `_Ṙ` | `num -> num` | tan(**x**)
+| `_Ṡ` | `num -> num` | tanh(**x**)
 
 # Special
 

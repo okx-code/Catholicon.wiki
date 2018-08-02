@@ -40,6 +40,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `C` | `-> int` | Read the last literal integer created. Example: `+10C` is `20`.
 | `D` | `-> flt` | Returns a uniformly random number **[0, 1)**
 | `E` | `-> flt` | Returns a normal deviate float - that is, the mean is 0 and the standard deviation is 1.
+| `a` | `num -> num` | 1 - **x**
 | ` ` | `any -> any` | Yield; return **x**. Can be used to separate arguments (ie `Ȧ1 2` is `12`)
 | `!` | `escape(-> any) -> any` | Execute **x** until it returns the same value twice in a row. In replacement for the lack of a value, uses the previous value or the input for the first exeuction.
 | `#` | `any -> fun` | Convert **x** into a function.

@@ -1,4 +1,4 @@
-This page specifies all the functions in Catholicon, and what arguments they take. Inputs are automatically coerced to the required type if possible, but output types are strict. **x** specifies the first argument to a function, **y** the second. Valid types are: any, str, num, int, flt, bool, list[], tuple[], stream[], fun(), escape(), vec[], two_char().
+This page specifies all the functions in Catholicon, and what arguments they take. Inputs are automatically coerced to the required type if possible, but output types are strict. **x** specifies the first argument to a function, **y** the second. Valid types are: any, str, num, int, flt, bool, atom, list[], tuple[], stream[], fun(), escape(), vec[], two_char()
 
 vec[] means something is vectorisable.
 
@@ -32,9 +32,14 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `Ẋ` | `vec[num -> int]` | Ceil.
 | `Ẏ` | `vec[num -> int]` | Floor.
 | `Ż` | `vec[num -> int]` | Round.
+| `ȧ` | `vec[str -> str]` | Upcase.
+| `ḃ` | `vec[str -> str]` | Downcase.
+| `ċ` | `vec[str -> str]` | Trim; remove leading and trailing whitespace.
 | `A` | `any -> any` | Assign **x** to the variable A.
 | `B` | `-> any` | Read variable A.
 | `C` | `-> int` | Read the last literal integer created. Example: `+10C` is `20`.
+| `D` | `-> flt` | Returns a uniformly random number **[0, 1)**
+| `E` | `-> flt` | Returns a normal deviate float - that is, the mean is 0 and the standard deviation is 1.
 | ` ` | `any -> any` | Yield; return **x**. Can be used to separate arguments (ie `Ȧ1 2` is `12`)
 | `!` | `escape(-> any) -> any` | Execute **x** until it returns the same value twice in a row. In replacement for the lack of a value, uses the previous value or the input for the first exeuction.
 | `#` | `any -> fun` | Convert **x** into a function.
@@ -98,6 +103,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `_Q̇` | `num -> num` | sinh(**x**)
 | `_Ṙ` | `num -> num` | tan(**x**)
 | `_Ṡ` | `num -> num` | tanh(**x**)
+| `_Ṫ` | `str -> atom` | Convert to an atom.
 
 # Special
 

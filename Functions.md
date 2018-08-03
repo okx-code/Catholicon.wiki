@@ -45,6 +45,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `a` | `num -> num` | 1 - **x**
 | `b` | `-> flt` | Returns a uniformly random number **[0, 1)**
 | `c` | `-> flt` | Returns a normal deviate float - that is, the mean is 0 and the standard deviation is 1.
+| `d` | `vec[str -> bool]` | Is empty?
 | ` ` | `any -> any` | Yield; return **x**. Can be used to separate arguments (ie `Ȧ1 2` is `12`)
 | `!` | `escape(-> any) -> any` | Execute **x** until it returns the same value twice in a row. In replacement for the lack of a value, uses the previous value or the input for the first exeuction.
 | `#` | `any -> fun` | Convert **x** into a function.
@@ -75,6 +76,14 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `i̇ ` | `vec[list -> int]` |  Length. Works on strings and integers too.
 | `j̇` | `num, escape(num -> bool) -> list[num]` | Decompose **x** into the largest values matching **y**. Example: `j̇35k̇√` -> `decompose(35, num -> is_whole_num(sqrt(num)))` decomposes into square numbers and returns `[25, 9, 1]`
 | `k̇` | `vec[num -> bool]` | Is whole number?
+| `l̇` | `list[any], escape(any -> any) -> list[any]` | Map each element of the **x** by **y**.
+| `ṁ` | `vec[str, int -> str]` | Pad **x** by leading spaces to length **y**.
+| `ṅ` | `vec[str, int -> str]` | Pad **x** by trailing spaces to length **y**.
+| `ȯ` | `vec[int -> int]` | Factorial.
+| `ṗ` | `vec[num, num -> num]` | Maximum.
+| `q̇` | `vec[num, num -> num]` | Minimum.
+| `ṙ` | `vec[num, num -> num]` | Power.
+| `ṡ` | `vec[num -> int` | Square root, then floor.
 | `~` | n/a | Close escaped code. Example: `='a~"a"` -> `=('a~, "a")` result in `true`.
 | `²` | `vec[num -> flt]` | **x** * **x**
 | `√` | `vec[num -> flt]` | Square root.

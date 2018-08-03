@@ -38,9 +38,13 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `A` | `any -> any` | Assign **x** to the variable A.
 | `B` | `-> any` | Read variable A.
 | `C` | `-> int` | Read the last literal integer created. Example: `+10C` is `20`.
-| `D` | `-> flt` | Returns a uniformly random number **[0, 1)**
-| `E` | `-> flt` | Returns a normal deviate float - that is, the mean is 0 and the standard deviation is 1.
+| `D` | `-> any` | Read the current value in a loop.
+| `E` | `-> int` | 10
+| `F` | `-> int` | 100
+| `G` | `-> int` | 1000
 | `a` | `num -> num` | 1 - **x**
+| `b` | `-> flt` | Returns a uniformly random number **[0, 1)**
+| `c` | `-> flt` | Returns a normal deviate float - that is, the mean is 0 and the standard deviation is 1.
 | ` ` | `any -> any` | Yield; return **x**. Can be used to separate arguments (ie `Ȧ1 2` is `12`)
 | `!` | `escape(-> any) -> any` | Execute **x** until it returns the same value twice in a row. In replacement for the lack of a value, uses the previous value or the input for the first exeuction.
 | `#` | `any -> fun` | Convert **x** into a function.
@@ -68,7 +72,10 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `ḟ` | `vec[str, str -> list[str]]` | Split **x** on **y**.
 | `ġ` | `vec[str, str -> int]` | Count the amount of times **y** appears in **x**.
 | `ḣ` | `vec[str, int -> str]` | Get the character at element **y** modulo the length of **x** in **x**.
-| `~` | n/a | Close escaped code. Example: `='a~"a"` > `=('a~, "a")` > `true`.
+| `i̇ ` | `vec[list -> int]` |  Length. Works on strings and integers too.
+| `j̇` | `num, escape(num -> bool) -> list[num]` | Decompose **x** into the largest values matching **y**. Example: `j̇35k̇√` -> `decompose(35, num -> is_whole_num(sqrt(num)))` decomposes into square numbers and returns `[25, 9, 1]`
+| `k̇` | `vec[num -> bool]` | Is whole number?
+| `~` | n/a | Close escaped code. Example: `='a~"a"` -> `=('a~, "a")` result in `true`.
 | `²` | `vec[num -> flt]` | **x** * **x**
 | `√` | `vec[num -> flt]` | Square root.
 | `≠` | `vec[any, any -> bool]` | **x** != **y**
@@ -78,13 +85,25 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 
 | Name | Value |
 | ---- | ----- |
-| <code>`Ȧ</code> | 10
-| <code>`Ḃ</code> | 100
-| <code>`Ċ</code> | 1000
+| <code>`Ȧ</code> | 16
+| <code>`Ḃ</code> | 32
+| <code>`Ċ</code> | 64
 | <code>`Ḋ</code> | abcdefghijklmnopqrstuvwxyz
 | <code>`Ė</code> | 3.141592653589793
-| <code>`Ḟ</code> | 1.618033988749895
-| <code>`Ġ</code> | 6.283185307179586
+| <code>`Ġ</code> | 1.618033988749895
+| <code>`Ḟ\</code> | 6.283185307179586
+| <code>`Ḣ`/code> | 2<sup>7
+| <code>`İ</code> | 2<sup>8 -1
+| <code>`J̇</code> | 2<sup>8
+| <code>`K̇</code> | 2<sup>9
+| <code>`L̇</code> | 2<sup>10
+| <code>`Ṁ</code> | 2<sup>11
+| <code>`Ṅ</code> | 2<sup>15
+| <code>`Ȯ</code> | 2<sup>16
+| <code>`Ṗ</code> | 2<sup>31
+| <code>`Q̇</code> | 2<sup>32
+| <code>`Ṙ</code> | 2<sup>63
+| <code>`Ṡ</code> | 2<sup>64
 
 # _ monads
 

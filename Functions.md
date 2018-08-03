@@ -94,6 +94,8 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `ẋ` | `vec[str -> str]` | Encode into base 32.
 | `ẏ` | `vec[str -> str]` | Decode from base 64.
 | `ż` | `vec[str -> str]` | Encode into base 64.
+| `Ạ` | `vec[num -> num]` | Halve.
+| `Ḅ` | `vec[num -> num]` | Double.
 | `~` | n/a | Close escaped code. Example: `='a~"a"` -> `=('a~, "a")` result in `true`.
 | `²` | `vec[num -> flt]` | **x** * **x**
 | `√` | `vec[num -> flt]` | Square root.
@@ -123,6 +125,14 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | <code>`Q̇</code> | 2<sup>32
 | <code>`Ṙ</code> | 2<sup>63
 | <code>`Ṡ</code> | 2<sup>64
+| <code>`Ṫ</code> | 1/3
+| <code>`U̇</code> | 1/4
+| <code>`V̇</code> | 1/5
+| <code>`Ẇ</code> | 2/3
+| <code>`Ẋ</code> | 3/4
+| <code>`Ẏ</code> | 2/5
+| <code>`Ż</code> | 3/5
+| <code>`ȧ</code> | 4/5
 
 # _ monads
 

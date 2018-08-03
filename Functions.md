@@ -96,7 +96,10 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `ż` | `vec[str -> str]` | Encode into base 64.
 | `Ạ` | `vec[num -> num]` | Halve.
 | `Ḅ` | `vec[num -> num]` | Double.
-| `C̣` | vec[int], list[any] -> vec[any]` | Get the element **x** in the list **y**. Can vectorise to getting multiple elements in a list.
+| `C̣` | `vec[int], list[any] -> vec[any]` | Get the element **x** in the list **y**. Can vectorise to getting multiple elements in a list.
+| `Ḍ` | `any -> list[any]` | Group by consecutive elements.
+| `Ẹ` | `list[num] -> list[num]` | Cumulative sum.
+| `F̣` | `list[any] -> list[any]` | Flatten one level.
 | `~` | n/a | Close escaped code. Example: `='a~"a"` -> `=('a~, "a")` result in `true`.
 | `²` | `vec[num -> flt]` | **x** * **x**
 | `√` | `vec[num -> flt]` | Square root.

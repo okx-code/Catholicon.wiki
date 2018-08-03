@@ -35,6 +35,8 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `ȧ` | `vec[str -> str]` | Upcase.
 | `ḃ` | `vec[str -> str]` | Downcase.
 | `ċ` | `vec[str -> str]` | Trim; remove leading and trailing whitespace.
+| `ḋ` | `vec[flt -> str]` | Returns a fraction in its most simplified form as a string, ie `ḋ"0.8"` is `4/5`.
+| `ė` | `vec[str -> flt]` | Split by `/` and divide. Example: `ė"4/5"` is `0.8`.
 | `A` | `any -> any` | Assign **x** to the variable A.
 | `B` | `-> any` | Read variable A.
 | `C` | `-> int` | Read the last literal integer created. Example: `+10C` is `20`.
@@ -46,6 +48,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `b` | `-> flt` | Returns a uniformly random number **[0, 1)**
 | `c` | `-> flt` | Returns a normal deviate float - that is, the mean is 0 and the standard deviation is 1.
 | `d` | `vec[str -> bool]` | Is empty?
+| `e` | `str -> any` | Evaluate.
 | ` ` | `any -> any` | Yield; return **x**. Can be used to separate arguments (ie `Ȧ1 2` is `12`)
 | `!` | `escape(-> any) -> any` | Execute **x** until it returns the same value twice in a row. In replacement for the lack of a value, uses the previous value or the input for the first exeuction.
 | `#` | `any -> fun` | Convert **x** into a function.
@@ -85,6 +88,12 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `ṙ` | `vec[num, num -> num]` | Power.
 | `ṡ` | `vec[num -> int` | Square root, then floor.
 | `ṫ` | `vec[int, int -> int]` | LCM.
+| `u̇` | `vec[str -> str]` | Decode from base 16.
+| `v̇` | `vec[str -> str]` | Encode into base 16.
+| `ẇ` | `vec[str -> str]` | Decode from base 32. 
+| `ẋ` | `vec[str -> str]` | Encode into base 32.
+| `ẏ` | `vec[str -> str]` | Decode from base 64.
+| `ż` | `vec[str -> str]` | Encode into base 64.
 | `~` | n/a | Close escaped code. Example: `='a~"a"` -> `=('a~, "a")` result in `true`.
 | `²` | `vec[num -> flt]` | **x** * **x**
 | `√` | `vec[num -> flt]` | Square root.

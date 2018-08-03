@@ -84,6 +84,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `q̇` | `vec[num, num -> num]` | Minimum.
 | `ṙ` | `vec[num, num -> num]` | Power.
 | `ṡ` | `vec[num -> int` | Square root, then floor.
+| `ṫ` | `vec[int, int -> int]` | LCM.
 | `~` | n/a | Close escaped code. Example: `='a~"a"` -> `=('a~, "a")` result in `true`.
 | `²` | `vec[num -> flt]` | **x** * **x**
 | `√` | `vec[num -> flt]` | Square root.

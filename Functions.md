@@ -93,7 +93,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | <code>`Ġ</code> | 1.618033988749895
 | <code>`Ḟ\</code> | 6.283185307179586
 | <code>`Ḣ`/code> | 2<sup>7
-| <code>`İ</code> | 2<sup>8 -1
+| <code>`İ</code> | 2<sup>8</sup> - 1
 | <code>`J̇</code> | 2<sup>8
 | <code>`K̇</code> | 2<sup>9
 | <code>`L̇</code> | 2<sup>10

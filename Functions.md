@@ -38,9 +38,9 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `ḋ` | `vec[flt -> str]` | Returns a fraction in its most simplified form as a string, ie `ḋ"0.8"` is `4/5`.
 | `ė` | `vec[str -> flt]` | Split by `/` and divide. Example: `ė"4/5"` is `0.8`.
 | `A` | `any -> any` | Assign **x** to the variable A.
-| `B` | `-> any` | Read variable A.
-| `C` | `-> int` | Read the last literal integer created. Example: `+10C` is `20`.
-| `D` | `-> any` | Read the current value in a loop.
+| `B` | `-> any` | Read variable A (default: 2)
+| `C` | `-> int` | Read the last literal integer created. Example: `+10C` is `20` (default: 0)
+| `D` | `-> any` | Read the current value in a loop (default: 1)
 | `E` | `-> int` | 10
 | `F` | `-> int` | 100
 | `G` | `-> int` | 1000
@@ -68,6 +68,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `=` | `vec[any, any -> bool]` | **x** == **y**
 | `>` | `vec[num, num -> bool]` | Greater than?
 | `?` | `two_char() -> str` | Get the next character literally.
+| `@` | `escape(-> any) -> str` | Codepoints.
 | `_` | `vec[to_char(any) -> any]` | Two character monads - see below.
 | `\`` | `two_char() -> any` | Two character nilads - see below.
 | `{` | `vec[num, num -> bool]` | Less than or equal to?
@@ -137,6 +138,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | <code>`Ẏ</code> | 2/5
 | <code>`Ż</code> | 3/5
 | <code>`ȧ</code> | 4/5
+| <code>`ḃ</code> | 15
 
 # _ monads
 

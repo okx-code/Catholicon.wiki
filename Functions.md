@@ -12,7 +12,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `Ḋ` | `vec[num -> flt]` | Increment.
 | `Ė` | `vec[str, int]` | Convert **x** from base **y** to base 10.
 | `Ḟ` | `vec[int, int]` | Convert **x** from base 10 to base **y**.
-| `Ġ` | `vec[str -> str]` | Returns the first character of **x**.
+| `Ġ` | `vec[str -> str]` | Removes the first character of **x**.
 | `Ḣ` | `int -> list[int]` | 0..**x**
 | `İ` | `int -> list[int]` | 1..**x**
 | `J̇` | `int, int -> list[int]` | **x**..**y**

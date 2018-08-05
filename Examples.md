@@ -7,7 +7,7 @@
 * `Ḋ` (increment) is called with `ĖȦDĊ36`
 * `Ė` (convert from base) is called with `ȦDĊ` and `36`.
 * `Ȧ` (concatenate) is called with `D` and `Ċ`.
-* `D` is the loop variable, but since we are not in a loop it defaults to one.
+* `D` is the loop variable, but since we are not in a loop it defaults to 1.
 * `Ċ` gets a line of input, and evaluates it, `"123456zzzz"` for example.
 * `ȦDĊ` results in `1123456zzzz`.
 * `ĖȦDĊ36` converts **x** (the first argument) from base **y** (the second argument), which results in `3763604730256127`.

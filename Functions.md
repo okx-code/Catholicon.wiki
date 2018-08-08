@@ -44,6 +44,8 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `E` | `-> int` | 10
 | `F` | `-> int` | 100
 | `G` | `-> int` | 1000
+| `H` | `-> any` | The first input
+| `I` | `-> int` | 500.
 | `a` | `num -> num` | 1 - **x**
 | `b` | `-> flt` | Returns a uniformly random number **[0, 1)**
 | `c` | `-> flt` | Returns a normal deviate float - that is, the mean is 0 and the standard deviation is 1.
@@ -56,11 +58,14 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `&` | `escape(-> any) -> fun(-> any)` | Escape. Example: `$%1` returns 1, as `%1` returns `fn -> 1` and `$` evaluatates it. This is different to `#` as does not evaluate the code, and instead escapes it. It is then evaluated when the method is called.
 | `%` | `vec[int, int -> int]` | Modulo.
 | `'` | `escape(-> any) -> str` | Convert to a string.
+| `(` | `any -> any` | Print with newline.
+| `)` | `any -> any` | Print without newline.
 | `*` | `vec[num, num -> num]` | Multiply.
 | `+` | `vec[num, num -> num]` | Add.
-| `,` | `any -> any` | Print with newline.
+| `,` | `num -> num` | Multiply by 1000.
 | `-` | `vec[num, num -> num]` | Subtract.
-| `.` | `any -> any` | Print without newline.
+| `.` | `num -> num` | Divide by 100.
+| `)` | `any -> any` | Print without newline.
 | `/` | `vec[num, num -> num]` | Divide.
 | `:` | `list[any], list[any] -> list[any]` | List concatenate.
 | `;` | `list[any], list[any] -> list[any]` | List subtraction; removes the first occurrence of an item in **x** for each item in **y**.
@@ -143,7 +148,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | <code>`Ẏ</code> | 2/5
 | <code>`Ż</code> | 3/5
 | <code>`ȧ</code> | 4/5
-| <code>`ḃ</code> | 15
+| <code>`ḃ</code> | 16
 
 # _ monads
 

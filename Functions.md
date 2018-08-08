@@ -104,7 +104,8 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `G̣` | `list[any] -> escape(any -> any)` | Reduce by the implicit variable and the loop variable.
 | `Ḥ` | `vec[int -> list[int]]` | Prime factors.
 | `Ị` | `list[any] -> any` | Head; get the first element
-| `J̣` | `list[any] -> list[any]` | Tail; get everything bug the first elemtn
+| `J̣` | `list[any] -> list[any]` | Tail; get everything but the first element.
+| `Ḳ` | `list[num] -> list[num]` | Deltas; differences between elements.
 | `~` | n/a | Close escaped code. Example: `='a~"a"` -> `=('a~, "a")` result in `true`.
 | `²` | `vec[num -> flt]` | **x** * **x**
 | `√` | `vec[num -> flt]` | Square root.

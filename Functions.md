@@ -116,6 +116,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `Ṇ` | `two_char(), list[any] -> list[any]` | Map over the next character. `Ṇi̇` finds the length of each element in **y** (but you can also use `P̣`)
 | `Ọ` | `list[any], int` | Duplicate each element of **x**, **y** times.
 | `P̣` | `list[list[any]]` | Length of each for each in **x**.
+| `Q̣` | `list[any], vec[any] -> vec[any]` | Count the amount of **y** in **x**.
 | `~` | n/a | Close escaped code. Example: `='a~?a` -> `=('a~, ?a)` results in `true`.
 | `²` | `vec[num -> flt]` | **x** * **x**
 | `√` | `vec[num -> flt]` | Square root.

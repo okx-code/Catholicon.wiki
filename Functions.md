@@ -113,8 +113,9 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `Ḳ` | `list[num] -> list[num]` | Deltas; differences between elements.
 | `Ḷ` | `list[any] -> any` | Maximum.
 | `Ṃ` | `list[any] -> any` | Minimum.
-| `Ṇ` | `two_char(), list[any] -> list[any]` | Map over the next character. `Ṇi̇` finds the length of each element in **y**. 
+| `Ṇ` | `two_char(), list[any] -> list[any]` | Map over the next character. `Ṇi̇` finds the length of each element in **y** (but you can also use `P̣`)
 | `Ọ` | `list[any], int` | Duplicate each element of **x**, **y** times.
+| `P̣` | `list[list[any]]` | Length of each for each in **x**.
 | `~` | n/a | Close escaped code. Example: `='a~?a` -> `=('a~, ?a)` results in `true`.
 | `²` | `vec[num -> flt]` | **x** * **x**
 | `√` | `vec[num -> flt]` | Square root.

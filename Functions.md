@@ -105,13 +105,17 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `C̣` | `vec[int], list[any] -> vec[any]` | Get the element **x** in the list **y**. Can vectorise to getting multiple elements in a list.
 | `Ḍ` | `any -> list[any]` | Group by consecutive elements.
 | `Ẹ` | `list[num] -> list[num]` | Cumulative sum.
-| `F̣` | `list[any] -> list[any]` | Flatten one level.
+| `F̣` | `list[any] -> list[any]` | Flattens a list of nested lists.
 | `G̣` | `list[any] -> escape(any -> any)` | Reduce by the implicit variable and the loop variable.
 | `Ḥ` | `vec[int -> list[int]]` | Prime factors.
 | `Ị` | `list[any] -> any` | Head; get the first element
 | `J̣` | `list[any] -> list[any]` | Tail; get everything but the first element.
 | `Ḳ` | `list[num] -> list[num]` | Deltas; differences between elements.
-| `~` | n/a | Close escaped code. Example: `='a~"a"` -> `=('a~, "a")` result in `true`.
+| `Ḷ` | `list[any] -> any` | Maximum.
+| `Ṃ` | `list[any] -> any` | Minimum.
+| `Ṇ` | `two_char(), list[any] -> list[any]` | Map over the next character. `Ṇi̇` finds the length of each element in **y**. 
+| `Ọ` | `list[any], int` | Duplicate each element of **x**, **y** times.
+| `~` | n/a | Close escaped code. Example: `='a~?a` -> `=('a~, ?a)` results in `true`.
 | `²` | `vec[num -> flt]` | **x** * **x**
 | `√` | `vec[num -> flt]` | Square root.
 | `≠` | `vec[any, any -> bool]` | **x** != **y**

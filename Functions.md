@@ -75,7 +75,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `?` | `two_char() -> str` | Get the next character literally.
 | `@` | `escape(-> any) -> str` | Codepoints.
 | `_` | `vec[to_char(any) -> any]` | Two character monads - see below.
-| `\`` | `two_char() -> any` | Two character nilads - see below.
+| <code>`</code> | `two_char() -> any` | Two character nilads - see below.
 | `{` | `vec[num, num -> bool]` | Less than or equal to?
 | `\|` | `vec[any, any -> bool]` | **x** === **y**
 | `}` | `vec[num, num -> bool]` | Less Greater or equal to?

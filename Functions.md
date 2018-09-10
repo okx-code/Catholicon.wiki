@@ -6,7 +6,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 
 | Name | Spec | Function |
 |-------|------|----------|
-| `²` | `vec[num -> num]` | **x** * **x**
+| `²` | `vec[num -> num]` | Square; **x** * **x**
 | `√` | `vec[num -> flt]` | Square root.
 | `≠` | `vec[any, any -> bool]` | **x** != **y**
 | `½` | `vec[num -> num]` | Halve.

@@ -84,7 +84,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `ṗ` | `vec[str, str -> int]` | Count the amount of times **y** appears in **x**.
 | `ṙ` | `vec[str, int -> str]` | Get the character at element **y** modulo the length of **x** in **x**.
 | `ṡ ` | `vec[list -> int]` |  Length. Works on strings and integers too.
-| `ṫ` | `num, escape(num -> bool) -> list[num]` | Decompose **x** into the largest values matching **y**. Example: `j̇35k̇√` -> `decompose(35, num -> is_whole_num(sqrt(num)))` decomposes into square numbers and returns `[25, 9, 1]`
+| `ṫ` | `num, escape(num -> bool) -> list[num]` | Decompose **x** into the largest values matching **y**. Example: `ṫ35ẇ√` -> `decompose(35, num -> is_whole_num(sqrt(num)))` decomposes into square numbers and returns `[25, 9, 1]`
 | `ẇ` | `vec[num -> bool]` | Is whole number?
 | `ẋ` | `list[any], escape(any -> any) -> list[any]` | Map each element of the **x** by **y**.
 | `ẏ` | `vec[str, int -> str]` | Pad **x** by leading spaces to length **y**.
@@ -118,7 +118,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `ǰ` | `list[num] -> list[num]` | Deltas; differences between elements.
 | `ǩ` | `list[any] -> any` | Maximum.
 | `ľ` | `list[any] -> any` | Minimum.
-| `ň` | `two_char(), list[any] -> list[any]` | Map over the next character. `Ṇi̇` finds the length of each element in **y** (but you can also use `P̣`)
+| `ň` | `two_char(), list[any] -> list[any]` | Map over the next character. `ňṡ` finds the length of each element in **y** (but you can also use `ř`)
 | `ǒ` | `list[any], int` | Duplicate each element of **x**, **y** times.
 | `ř` | `list[list[any]]` | Length of each for each in **x**.
 | `š` | `list[any], vec[any] -> vec[any]` | Count the amount of **y** in **x**.

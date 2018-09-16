@@ -89,6 +89,11 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `ẋ` | `list[any], escape(any -> any) -> list[any]` | Map each element of the **x** by **y**.
 | `ẏ` | `vec[str, int -> str]` | Pad **x** by leading spaces to length **y**.
 | `ż` | `vec[str, int -> str]` | Pad **x** by trailing spaces to length **y**.
+| `Ạ` | `-> str` | `abcdefghijklmnopqrstuvwxyz`
+| `Ḅ` | `-> str` | `ABCDEFGHIJKLMNOPQRSTUVWXYZ`
+| `Ḍ` | `-> str` | `bcdfghjklmnpqrstvwxyz`
+| `Ẹ` | `-> str` | `aeiou`
+| `Γ` | `vec[str, str, str -> str]` | Replace.
 | `Ǎ` | `vec[int -> int]` | Factorial.
 | `Č` | `vec[num, num -> num]` | Maximum.
 | `Ď` | `vec[num, num -> num]` | Minimum.
@@ -117,6 +122,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `ǒ` | `list[any], int` | Duplicate each element of **x**, **y** times.
 | `ř` | `list[list[any]]` | Length of each for each in **x**.
 | `š` | `list[any], vec[any] -> vec[any]` | Count the amount of **y** in **x**.
+| `ť` | `vec[str -> list[str]]` | Graphemes (characters).
 | `‰` | `vec[num -> num]`| Per-mille; divide by 1000.
 | `≤` | `vec[num, num -> bool]` | Less than or equal to?
 | `≥` | `vec[num, num -> bool]` | Greater or equal to?

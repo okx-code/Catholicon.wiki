@@ -32,9 +32,9 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `Ẏ` | `vec[num -> num]` | Decrement.
 | `Ż` | `vec[int -> int]` | Bit count; count the number of one bits in the binary representation of **x**.
 | `A` | `any -> any` | Assign **x** to the variable A.
-| `B` | `-> any` | Read variable A (default: 2)
-| `C` | `-> int` | Read the last literal integer created. Example: `+10C` is `20` (default: 0)
-| `D` | `-> any` | Read the current value in a loop (default: 1)
+| `B` | `-> any` | Read variable A (default: 16)
+| `C` | `-> int` | Read the last literal integer created. Example: `+10C` is `20` (default: 36)
+| `D` | `-> any` | Read the current value in a loop (default: -1)
 | `E` | `-> int` | 10
 | `F` | `-> int` | 100
 | `G` | `-> int` | 1000

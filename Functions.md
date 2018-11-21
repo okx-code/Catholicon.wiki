@@ -94,6 +94,8 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `Ḍ` | `-> str` | `bcdfghjklmnpqrstvwxyz`
 | `Ẹ` | `-> str` | `aeiou`
 | `Γ` | `vec[str, str, str -> str]` | Replace.
+| `π` | `-> num` | Pi - 3.141592...
+| `τ` | `-> num` | Tau - 6.28318...
 | `Ǎ` | `vec[int -> int]` | Factorial.
 | `Č` | `vec[num, num -> num]` | Maximum.
 | `Ď` | `vec[num, num -> num]` | Minimum.

@@ -95,6 +95,8 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `Ẹ` | `-> str` | `aeiou`
 | `Γ` | `vec[str, str, str -> str]` | Replace.
 | `π` | `-> num` | Pi - 3.141592...
+| `ρ` | `vec[num], escape(num -> bool) -> num` | Nth-that-matches; returns the nth integer for which the function returns true (0-indexed)
+| `σ` | `vec[num], escape(num -> bool) -> num` | Above, but 1-indexed.
 | `τ` | `-> num` | Tau - 6.28318...
 | `φ` | `-> num` | Golden ratio - 1.61803...
 | `Ǎ` | `vec[int -> int]` | Factorial.
@@ -126,6 +128,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `ř` | `list[list[any]]` | Length of each for each in **x**.
 | `š` | `list[any], vec[any] -> vec[any]` | Count the amount of **y** in **x**.
 | `ť` | `vec[str -> list[str]]` | Graphemes (characters).
+| `ǔ` | `vec[str, str -> bool]` | **x** contains **y**
 | `‰` | `vec[num -> num]`| Per-mille; divide by 1000.
 | `≤` | `vec[num, num -> bool]` | Less than or equal to?
 | `≥` | `vec[num, num -> bool]` | Greater or equal to?

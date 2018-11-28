@@ -111,6 +111,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `Ǒ` | `vec[str -> str]` | Encode into base 32.
 | `Ř` | `vec[str -> str]` | Decode from base 64.
 | `Š` | `vec[str -> str]` | Encode into base 64.
+| `Ť` | `list[any] -> list[any]` | Reverse.
 | `Ǔ` | `vec[num -> num]` | Double.
 | `Ž` | `vec[int], list[any] -> vec[any]` | Get the element **x** in the list **y**. Can vectorise to getting multiple elements in a list.
 | `ǎ` | `any -> list[any]` | Group by consecutive equal elements.
@@ -128,7 +129,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `ř` | `list[list[any]]` | Length of each for each in **x**.
 | `š` | `list[any], vec[any] -> vec[any]` | Count the amount of **y** in **x**.
 | `ť` | `vec[str -> list[str]]` | Graphemes (characters).
-| `ǔ` | `vec[str, str -> bool]` | **x** contains **y**
+| `ǔ` | `vec[str, str -> bool]` | **y** contains **x**
 | `‰` | `vec[num -> num]`| Per-mille; divide by 1000.
 | `≤` | `vec[num, num -> bool]` | Less than or equal to?
 | `≥` | `vec[num, num -> bool]` | Greater or equal to?

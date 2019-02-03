@@ -78,7 +78,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `ḟ` | `vec[str -> str]` | Upcase.
 | `ġ` | `vec[str -> str]` | Downcase.
 | `ḣ` | `vec[str -> str]` | Trim; remove leading and trailing whitespace.
-| `ṁ` | `vec[flt -> str]` | Returns a fraction in its most simplified form as a string, ie `ḋ"0.8"` is `4/5`.
+| `ṁ` | `vec[flt -> str]` | Returns a fraction in its most simplified form as a string, ie `ṁ"0.5"` is `1/2`.
 | `ṅ` | `vec[str -> flt]` | Split by `/` and divide. Example: `ė"4/5"` is `0.8`.
 | `ȯ` | `vec[str, str -> list[str]]` | Split **x** on **y**.
 | `ṗ` | `vec[str, str -> int]` | Count the amount of times **y** appears in **x**.

@@ -54,7 +54,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `n` | `int, int -> int` | Bitwise OR.
 | `o` | `int -> int` | Bitwise NOT.
 | `p` | `bool, bool -> bool` | Boolean AND. **x** && **y**
-| `q` | `bool, bool -> bool` | Boolean OR. **x** || **y**
+| `q` | `bool, bool -> bool` | Boolean OR. **x** \|\| **y**
 | `r` | `bool -> bool` | Boolean NOT. !**x**
 | `s` | `list[any] -> list[list[any]]` | Permutations
 | `t` | `int, list[any]` | Permutations of length **x**

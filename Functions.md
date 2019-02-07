@@ -62,6 +62,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `!` | `escape(-> any) -> any` | Execute **x** until it returns the same value twice in a row. In replacement for the lack of a value, uses the previous value or the input for the first exeuction.
 | `#` | `any -> fun` | Convert **x** into a function.
 | `$` | `fun -> any` | Run the function **x**.
+| `$` | `str -> str` | Upcase.
 | `&` | `escape(-> any) -> fun(-> any)` | Escape. Example: `$%1` returns 1, as `%1` returns `fn -> 1` and `$` evaluatates it. This is different to `#` as does not evaluate the code, and instead escapes it. It is then evaluated when the method is called.
 | `%` | `int, int -> int` | Modulo.
 | `'` | `escape(-> any) -> str` | Convert to a string.
@@ -88,7 +89,7 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `ċ` | `num -> int` | Ceil.
 | `ḋ` | `num -> int` | Floor.
 | `ė` | `num -> int` | Round.
-| `ḟ` | `str -> str` | Upcase.
+| `ḟ` | `str -> str` | Uppercase the first character and lowercase the rest
 | `ġ` | `str -> str` | Downcase.
 | `ḣ` | `str -> str` | Trim; remove leading and trailing whitespace.
 | `ṁ` | `flt -> str` | Returns a fraction in its most simplified form as a string, ie `ṁ"0.5"` is `1/2`.

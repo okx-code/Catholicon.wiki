@@ -53,6 +53,11 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `m` | `int, int -> int` | Bitwise XOR.
 | `n` | `int, int -> int` | Bitwise OR.
 | `o` | `int -> int` | Bitwise NOT.
+| `p` | `bool, bool -> bool` | Boolean AND. **x** && **y**
+| `q` | `bool, bool -> bool` | Boolean OR. **x** || **y**
+| `r` | `bool -> bool` | Boolean NOT. !**x**
+| `s` | `list[any] -> list[list[any]]` | Permutations
+| `t` | `int, list[any]` | Permutations of length **x**
 | ` ` | `any -> any` | Yield; return **x**. Can be used to separate arguments (ie `Ȧ1 2` is `12`)
 | `!` | `escape(-> any) -> any` | Execute **x** until it returns the same value twice in a row. In replacement for the lack of a value, uses the previous value or the input for the first exeuction.
 | `#` | `any -> fun` | Convert **x** into a function.

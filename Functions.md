@@ -12,8 +12,8 @@ The difference between `fun()` and `escape()` is that `fun()` is an Elixir anony
 | `Ḃ` | `any, any -> list[any, any]` | Yields a list with the two arguments as its contents
 | `Ċ` | `-> any` | Retrieves and evaluates a line of input.
 | `Ḋ` | `num -> flt` | Increment.
-| `Ė` | `str, int` | Convert **x** from base **y** to base 10.
-| `Ḟ` | `int, int` | Convert **x** from base 10 to base **y**.
+| `Ė` | `str, int` | Convert **y** from base **x** to base 10.
+| `Ḟ` | `int, int` | Convert **y** from base 10 to base **x**.
 | `Ġ` | `str -> str` | Removes the first character of **x**.
 | `Ḣ` | `int -> list[int]` | 0..**x**
 | `İ` | `int -> list[int]` | 1..**x**
